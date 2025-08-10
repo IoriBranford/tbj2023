@@ -1,0 +1,3 @@
+---@class tiled.Map
+---@field layers tiled.Layer[]
+---@field tilesets tiled.Tileset[]

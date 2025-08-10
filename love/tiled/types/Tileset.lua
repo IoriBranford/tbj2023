@@ -1,0 +1,2 @@
+---@class tiled.Tileset
+---@field tiles tiled.Tile[]
